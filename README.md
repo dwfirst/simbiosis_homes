@@ -1,4 +1,4 @@
-﻿![CyberNest Montana](assets/visualization-exterior.png)
+![CyberNest Montana](assets/visualization-exterior.png)
 
 # Simbiosis Homes / CyberNest Montana
 
@@ -65,4 +65,4 @@ Copyright © 2026 **Dwane Kimbrough** (dwfirst).
 This work is licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**. See [LICENSE](LICENSE) for full terms.
 
 * **Non-Commercial Use:** Free to read, fork, study, and build non-commercial prototypes with mandatory attribution to the author (Dwane Kimbrough / dwfirst).
-* **Commercial Use:** Commercial deployment, integration, or derivative commercial products require a separate commercial license agreement. Contact the author via GitHub (https://github.com).
+* **Commercial Use:** Commercial deployment, integration, or derivative commercial products require a separate commercial license agreement. Contact the author via GitHub (https://github.comdwfirst).

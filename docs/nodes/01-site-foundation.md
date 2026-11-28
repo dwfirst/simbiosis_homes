@@ -20,7 +20,7 @@ Required borings:
 - The service channel will be shallow (see Node 02). If groundwater is high, the channel design changes (membrane, sump, or raised profile).
 - Montana seismic design categories (D0 or D) are calculated from site-specific soil conditions. The geotech report feeds directly into the structural engineer's seismic design [citation:2].
 
-**Cost placeholder:** $3,000–$8,000 for a residential-scale geotech investigation in Montana. This is a fraction of the cost of re-engineering after a foundation failure.
+**Estimated cost:** $3,000–$8,000 for a residential-scale geotech investigation in Montana. This is a fraction of the cost of re-engineering after a foundation failure.
 
 ## 3. Regulatory Context (2026)
 

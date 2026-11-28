@@ -1,6 +1,6 @@
 ﻿# Simbiosis Homes — Concept Overview
 
-![CyberNest Montana](../assets/visualization-exterior.png)
+![CyberNest Montana](../../assets/visualization-exterior.png)
 
 ## 1. The Problem
 

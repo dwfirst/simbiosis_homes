@@ -29,7 +29,7 @@ A deep tunnel in Montana's frost conditions and seismic zone D is expensive and 
 - Joints: elastic waterproofing tape (Sika Combiflex or equivalent), not rigid cement. Tape must bridge both sides of the joint by at least 50mm.
 - At building entries: flexible waterproof sleeves + elastic sealant. No rigid concrete encapsulation.
 
-**Cost placeholder:** precast trough materials and installation, $40–$80 per linear foot (estimate, confirm with local supplier).
+**Estimated cost:** precast trough materials and installation, $40–$80 per linear foot (estimate, confirm with local supplier).
 
 ### 3.2 Variant A: Cast-in-Place Concrete + XPS
 

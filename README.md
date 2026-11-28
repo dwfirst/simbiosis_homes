@@ -58,23 +58,11 @@ Seismic Category D, wind up to 115 mph, and deep winter. The climate is not a bu
 GitHub-facing documents: English.
 Working drafts: bilingual allowed.
 
-## License
-Concept documentation. No license applied yet. Contact the repository owner before reuse.
+## License & Dual Licensing
 
-## License
+Copyright © 2026 **Dwane Kimbrough** (dwfirst).
 
-This concept documentation is licensed under **CC BY-NC-SA 4.0**. Attribution required. Commercial use requires permission from the author. See [LICENSE](LICENSE) for full text.
+This work is licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**. See [LICENSE](LICENSE) for full terms.
 
-**Authorship note:** Concept developed by dwfirst in collaboration with an AI assistant (DeepSeek). Public commit history in this repository serves as a dated record of authorship.
-
-## License
-
-This work is licensed under **CC BY-NC-SA 4.0**. Attribution required. Commercial use requires permission from the author. See [LICENSE](LICENSE) for full text.
-
-**Authorship note:** Concept developed by Dwane Kimbrough in collaboration with an AI assistant (DeepSeek). Public commit history in this repository serves as a dated record of authorship.
-
-## Development History
-
-The concept visualization was created by July 2026 (see `assets/visualization-exterior.png`, file metadata dated 08 July 2026). Concept development continued through mid-2026 in collaboration with Gemini (Google). Engineering documentation, structuring, and repository setup were completed in November 2026 in collaboration with DeepSeek.
-
-The repository was first published in November 2026. Commit history and file metadata provide a dated record of the work. This is an international collaboration: an American AI for concept exploration, a Chinese AI for engineering documentation, and a human visionary who directed both.
+* **Non-Commercial Use:** Free to read, fork, study, and build non-commercial prototypes with mandatory attribution to the author (Dwane Kimbrough / dwfirst).
+* **Commercial Use:** Commercial deployment, integration, or derivative commercial products require a separate commercial license agreement. Contact the author via GitHub (https://github.com).
